@@ -146,7 +146,10 @@ function anchorTmdbId(entry, recordsBySource) {
  */
 function pickRecord(entry, records, tmdbId) {
   const sameTitle = records.filter((record) => record.tmdbId === tmdbId && isSameTitle(entry, record));
-  if (entry.season == null) return sameTitle[0] ?? null;
+  if (entry.season == null) {
+    // A film has a single record; a series whose chart row names no season gets its newest one.
+    return sameTitle.sort((a, b) => (seasonOfRecord(b) ?? 0) - (seasonOfRecord(a) ?? 0))[0] ?? null;
+  }
   const sameSeason = sameTitle.find((record) => seasonOfRecord(record) === entry.season);
   if (sameSeason) return sameSeason;
   return sameTitle.length === 1 && seasonOfRecord(sameTitle[0]) == null ? sameTitle[0] : null;
