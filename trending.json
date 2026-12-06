@@ -1,0 +1,292 @@
+{
+  "country": "VN",
+  "week": "2026-11-29",
+  "source": "https://www.netflix.com/tudum/top10",
+  "items": [
+    {
+      "category": "films",
+      "rank": 1,
+      "title": "Spider-Man: Brand New Day",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "969681"
+      },
+      "slugs": {
+        "kkphim": "nguoi-nhen-khoi-dau-moi",
+        "vsmov": "nguoi-nhen-khoi-dau-moi",
+        "nguonc": "nguoi-nhen-khoi-dau-moi"
+      }
+    },
+    {
+      "category": "films",
+      "rank": 2,
+      "title": "Steps",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "1595124"
+      },
+      "slugs": {
+        "kkphim": "chi-em-ke",
+        "vsmov": "chi-em-ke"
+      }
+    },
+    {
+      "category": "films",
+      "rank": 3,
+      "title": "Guarding Stars",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "1551025"
+      },
+      "slugs": {
+        "kkphim": "ve-si-cua-ngoi-sao",
+        "vsmov": "ve-si-cua-ngoi-sao",
+        "nguonc": "ve-si-cua-ngoi-sao"
+      }
+    },
+    {
+      "category": "films",
+      "rank": 4,
+      "title": "The Mosquito Bowl",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "1458300"
+      },
+      "slugs": {
+        "kkphim": "tran-bong-cuoi-cung",
+        "vsmov": "tran-bong-cuoi-cung",
+        "nguonc": "tran-bong-cuoi-cung"
+      }
+    },
+    {
+      "category": "films",
+      "rank": 5,
+      "title": "Bunny!",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "1528577"
+      },
+      "slugs": {
+        "kkphim": "tho-oi",
+        "vsmov": "tho-oi"
+      }
+    },
+    {
+      "category": "films",
+      "rank": 6,
+      "title": "The Hunchback, Soul of Paris",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "1480665"
+      },
+      "slugs": {
+        "kkphim": "thang-gu-linh-hon-cua-paris",
+        "vsmov": "thang-gu-linh-hon-cua-paris",
+        "nguonc": "thang-gu-linh-hon-cua-paris"
+      }
+    },
+    {
+      "category": "films",
+      "rank": 7,
+      "title": "Drop",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "1249213"
+      },
+      "slugs": {
+        "kkphim": "buoi-hen-ho-kinh-hoang",
+        "vsmov": "buoi-hen-ho-kinh-hoang"
+      }
+    },
+    {
+      "category": "films",
+      "rank": 8,
+      "title": "Mai",
+      "season": null,
+      "tmdb": null,
+      "slugs": {}
+    },
+    {
+      "category": "films",
+      "rank": 9,
+      "title": "Fish, Fists and Ambergris",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "1569555"
+      },
+      "slugs": {
+        "kkphim": "truy-tim-long-dien-huong",
+        "vsmov": "truy-tim-long-dien-huong",
+        "nguonc": "truy-tim-long-dien-huong"
+      }
+    },
+    {
+      "category": "films",
+      "rank": 10,
+      "title": "The 4 Rascals",
+      "season": null,
+      "tmdb": {
+        "type": "movie",
+        "id": "1391703"
+      },
+      "slugs": {
+        "kkphim": "bo-tu-bao-thu",
+        "vsmov": "bo-tu-bao-thu",
+        "nguonc": "bo-tu-bao-thu"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 1,
+      "title": "The Blue Road",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "300523"
+      },
+      "slugs": {
+        "kkphim": "con-duong-buon-dau",
+        "vsmov": "con-duong-buon-dau",
+        "nguonc": "con-duong-buon-dau"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 2,
+      "title": "100 Days of Deception",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "293607"
+      },
+      "slugs": {
+        "kkphim": "100-ngay-lua-doi",
+        "vsmov": "100-ngay-lua-doi",
+        "nguonc": "100-ngay-lua-doi"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 3,
+      "title": "Doctor X: Mafia in White",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "293610"
+      },
+      "slugs": {
+        "kkphim": "bac-si-x",
+        "vsmov": "bac-si-x",
+        "nguonc": "bac-si-x"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 4,
+      "title": "Dead-End Job",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "289517"
+      },
+      "slugs": {
+        "kkphim": "viec-ma-luong-quai",
+        "vsmov": "viec-ma-luong-quai",
+        "nguonc": "viec-ma-luong-quai"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 5,
+      "title": "Sunshine Through the Rain",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "307853"
+      },
+      "slugs": {
+        "kkphim": "hom-nay-troi-do-mua-bong-may",
+        "vsmov": "hom-nay-troi-do-mua-bong-may",
+        "nguonc": "hom-nay-troi-do-mua-bong-may"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 6,
+      "title": "From",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "124364"
+      },
+      "slugs": {
+        "kkphim": "hoi-chuong-la"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 7,
+      "title": "The Body",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "291507"
+      },
+      "slugs": {
+        "kkphim": "the-body",
+        "vsmov": "the-xac"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 8,
+      "title": "Where the Mask Ends",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "300146"
+      },
+      "slugs": {
+        "kkphim": "ga-kim-thoa-ga-tram-vang",
+        "vsmov": "ga-kim-thoa-ga-tram-vang",
+        "nguonc": "ga-kim-thoa-ga-tram-vang"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 9,
+      "title": "Firefly Wedding",
+      "season": 1,
+      "tmdb": {
+        "type": "tv",
+        "id": "320909"
+      },
+      "slugs": {
+        "kkphim": "dam-cuoi-dom-dom",
+        "vsmov": "dam-cuoi-dom-dom"
+      }
+    },
+    {
+      "category": "tv",
+      "rank": 10,
+      "title": "The Apothecary Diaries",
+      "season": 3,
+      "tmdb": {
+        "type": "tv",
+        "id": "220542"
+      },
+      "slugs": {
+        "kkphim": "duoc-su-tu-su-phan-3",
+        "nguonc": "duoc-su-tu-su-phan-3"
+      }
+    }
+  ]
+}
