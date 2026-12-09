@@ -277,5 +277,1387 @@
         "nguonc": "kieu-hanh-va-dinh-kien-2026"
       }
     }
+  ],
+  "lists": [
+    {
+      "id": "vn-tv-weekly",
+      "title": "Top 10 phim bộ tuần này",
+      "shortTitle": "Phim bộ",
+      "description": "Top 10 Netflix tại Việt Nam, cập nhật mỗi tuần",
+      "badges": true,
+      "period": "2026-12-06",
+      "items": [
+        {
+          "category": "tv",
+          "rank": 1,
+          "title": "100 Days of Deception",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "293607"
+          },
+          "slugs": {
+            "kkphim": "100-ngay-lua-doi",
+            "vsmov": "100-ngay-lua-doi",
+            "nguonc": "100-ngay-lua-doi"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 2,
+          "title": "Trinity",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "294607"
+          },
+          "slugs": {
+            "vsmov": "vach-mat"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 3,
+          "title": "The Blue Road",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "300523"
+          },
+          "slugs": {
+            "vsmov": "con-duong-buon-dau",
+            "nguonc": "con-duong-buon-dau"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 4,
+          "title": "Fool Night",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "326247"
+          },
+          "slugs": {
+            "kkphim": "dem-ngay-tho",
+            "vsmov": "dem-cua-ke-ngoc",
+            "nguonc": "dem-cua-ke-ngoc"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 5,
+          "title": "Doctor X: Mafia in White",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "293610"
+          },
+          "slugs": {
+            "kkphim": "bac-si-x",
+            "vsmov": "bac-si-x",
+            "nguonc": "bac-si-x"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 6,
+          "title": "Dead-End Job",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "289517"
+          },
+          "slugs": {
+            "kkphim": "viec-ma-luong-quai",
+            "vsmov": "viec-ma-luong-quai",
+            "nguonc": "viec-ma-luong-quai"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 7,
+          "title": "From",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "124364"
+          },
+          "slugs": {
+            "kkphim": "hoi-chuong-la"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 8,
+          "title": "Empress of Flames",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "334379"
+          },
+          "slugs": {
+            "vsmov": "ngon-lua-vuong-trieu",
+            "nguonc": "ngon-lua-vuong-trieu"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 9,
+          "title": "Sunshine Through the Rain",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "307853"
+          },
+          "slugs": {
+            "kkphim": "hom-nay-troi-do-mua-bong-may",
+            "vsmov": "hom-nay-troi-do-mua-bong-may",
+            "nguonc": "hom-nay-troi-do-mua-bong-may"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 10,
+          "title": "Pride and Prejudice",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "288672"
+          },
+          "slugs": {
+            "kkphim": "pride-and-prejudice",
+            "vsmov": "kieu-hanh-va-dinh-kien-2026",
+            "nguonc": "kieu-hanh-va-dinh-kien-2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vn-films-weekly",
+      "title": "Top 10 phim lẻ tuần này",
+      "shortTitle": "Phim lẻ",
+      "description": "Top 10 Netflix tại Việt Nam, cập nhật mỗi tuần",
+      "badges": true,
+      "period": "2026-12-06",
+      "items": [
+        {
+          "category": "films",
+          "rank": 1,
+          "title": "Spider-Man: Brand New Day",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "969681"
+          },
+          "slugs": {
+            "kkphim": "nguoi-nhen-khoi-dau-moi",
+            "vsmov": "nguoi-nhen-khoi-dau-moi",
+            "nguonc": "nguoi-nhen-khoi-dau-moi"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 2,
+          "title": "The Hunchback, Soul of Paris",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1480665"
+          },
+          "slugs": {
+            "kkphim": "thang-gu-linh-hon-cua-paris",
+            "vsmov": "thang-gu-linh-hon-cua-paris",
+            "nguonc": "thang-gu-linh-hon-cua-paris"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 3,
+          "title": "Steps",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1595124"
+          },
+          "slugs": {
+            "vsmov": "chi-em-ke"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 4,
+          "title": "Snake Eyes: G.I. Joe Origins",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "568620"
+          },
+          "slugs": {
+            "nguonc": "biet-doi-gi-joe-xa-nhan-bao-thu"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 5,
+          "title": "Crayon Shinchan the Movie: Super Hot! The Spicy Kasukabe Dancers",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "films",
+          "rank": 6,
+          "title": "Bunny!",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1528577"
+          },
+          "slugs": {
+            "kkphim": "tho-oi",
+            "vsmov": "tho-oi"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 7,
+          "title": "The Mosquito Bowl",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1458300"
+          },
+          "slugs": {
+            "kkphim": "tran-bong-cuoi-cung",
+            "vsmov": "tran-bong-cuoi-cung",
+            "nguonc": "tran-bong-cuoi-cung"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 8,
+          "title": "Mai",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "films",
+          "rank": 9,
+          "title": "The 4 Rascals",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1391703"
+          },
+          "slugs": {
+            "kkphim": "bo-tu-bao-thu",
+            "vsmov": "bo-tu-bao-thu",
+            "nguonc": "bo-tu-bao-thu"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 10,
+          "title": "Ready Player One",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "333339"
+          },
+          "slugs": {
+            "vsmov": "dau-truong-ao",
+            "nguonc": "dau-truong-ao"
+          }
+        }
+      ]
+    },
+    {
+      "id": "global-weekly",
+      "title": "Thịnh hành toàn cầu",
+      "shortTitle": "Toàn cầu",
+      "description": "Top 40 Netflix toàn cầu tuần này, phim bộ và phim lẻ",
+      "badges": false,
+      "period": "2026-12-06",
+      "items": [
+        {
+          "category": "films",
+          "rank": 1,
+          "title": "In a Holidaze",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1588626"
+          },
+          "slugs": {
+            "vsmov": "choang-vang-ngay-giang-sinh",
+            "nguonc": "choang-vang-ngay-giang-sinh"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 2,
+          "title": "Trinity",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "294607"
+          },
+          "slugs": {
+            "vsmov": "vach-mat"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 3,
+          "title": "The Hunchback, Soul of Paris",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1480665"
+          },
+          "slugs": {
+            "kkphim": "thang-gu-linh-hon-cua-paris",
+            "vsmov": "thang-gu-linh-hon-cua-paris",
+            "nguonc": "thang-gu-linh-hon-cua-paris"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 4,
+          "title": "Dr. Seuss' The Grinch",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "films",
+          "rank": 5,
+          "title": "The Super Mario Galaxy Movie",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1226863"
+          },
+          "slugs": {
+            "kkphim": "phim-super-mario-thien-ha",
+            "vsmov": "sieu-mario-thien-ha",
+            "nguonc": "phim-super-mario-thien-ha"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 6,
+          "title": "Steps",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1595124"
+          },
+          "slugs": {
+            "vsmov": "chi-em-ke"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 7,
+          "title": "The Mosquito Bowl",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1458300"
+          },
+          "slugs": {
+            "kkphim": "tran-bong-cuoi-cung",
+            "vsmov": "tran-bong-cuoi-cung",
+            "nguonc": "tran-bong-cuoi-cung"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 8,
+          "title": "Pride and Prejudice",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "288672"
+          },
+          "slugs": {
+            "kkphim": "pride-and-prejudice",
+            "vsmov": "kieu-hanh-va-dinh-kien-2026",
+            "nguonc": "kieu-hanh-va-dinh-kien-2026"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 9,
+          "title": "Spider-Man: Brand New Day",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "969681"
+          },
+          "slugs": {
+            "kkphim": "nguoi-nhen-khoi-dau-moi",
+            "vsmov": "nguoi-nhen-khoi-dau-moi",
+            "nguonc": "nguoi-nhen-khoi-dau-moi"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 10,
+          "title": "The Hunting Wives",
+          "season": 2,
+          "tmdb": {
+            "type": "tv",
+            "id": "244447"
+          },
+          "slugs": {
+            "kkphim": "nhung-quy-ba-tho-san-phan-2",
+            "vsmov": "nhung-quy-ba-tho-san-phan-2",
+            "nguonc": "nhung-quy-ba-tho-san-phan-2"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 11,
+          "title": "Guarding Stars",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1551025"
+          },
+          "slugs": {
+            "kkphim": "ve-si-cua-ngoi-sao",
+            "vsmov": "ve-si-cua-ngoi-sao",
+            "nguonc": "ve-si-cua-ngoi-sao"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 12,
+          "title": "The Child",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1506401"
+          },
+          "slugs": {
+            "kkphim": "dua-tre",
+            "vsmov": "dua-tre"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 13,
+          "title": "Scene",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "films",
+          "rank": 14,
+          "title": "Rio",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "46195"
+          },
+          "slugs": {
+            "kkphim": "chu-vet-duoi-dai",
+            "vsmov": "chu-vet-duoi-dai",
+            "nguonc": "chu-vet-duoi-dai"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 15,
+          "title": "Rio 2",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "172385"
+          },
+          "slugs": {
+            "kkphim": "chu-vet-duoi-dai-2",
+            "nguonc": "chu-vet-duoi-dai-2"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 16,
+          "title": "Salish's 12 Games of Christmas",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "341600"
+          },
+          "slugs": {
+            "kkphim": "12-tro-choi-giang-sinh-cua-salish"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 17,
+          "title": "The Hunting Wives",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "244447"
+          },
+          "slugs": {
+            "kkphim": "nhung-quy-ba-tho-san-phan-1",
+            "vsmov": "nhung-quy-ba-tho-san-phan-1",
+            "nguonc": "nhung-quy-ba-tho-san-phan-1"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 18,
+          "title": "Drishyam: The Conclusion",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "tv",
+          "rank": 19,
+          "title": "The Trials of Karen Read",
+          "season": 1,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "tv",
+          "rank": 20,
+          "title": "The Body",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "291507"
+          },
+          "slugs": {
+            "kkphim": "the-body",
+            "vsmov": "the-xac"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 21,
+          "title": "Toos: The Van der Valk Kidnapping",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "302837"
+          },
+          "slugs": {
+            "kkphim": "toos-vu-bat-coc-van-der-valk",
+            "vsmov": "vu-bat-coc-van-der-valk",
+            "nguonc": "toos-vu-bat-coc-van-der-valk"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 22,
+          "title": "Real Steel",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "39254"
+          },
+          "slugs": {
+            "vsmov": "tay-dam-thep",
+            "nguonc": "tay-dam-thep"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 23,
+          "title": "Ādarsha Kutumbam House No: 47-AK47",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "tv",
+          "rank": 24,
+          "title": "From",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "124364"
+          },
+          "slugs": {
+            "kkphim": "hoi-chuong-la"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 25,
+          "title": "World War II: Behind Enemy Lines",
+          "season": 1,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "films",
+          "rank": 26,
+          "title": "The Christmas Switch",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "313093"
+          },
+          "slugs": {
+            "kkphim": "hoan-doi-dip-giang-sinh"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 27,
+          "title": "From",
+          "season": 2,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "tv",
+          "rank": 28,
+          "title": "Fool Night",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "326247"
+          },
+          "slugs": {
+            "kkphim": "dem-ngay-tho",
+            "vsmov": "dem-cua-ke-ngoc",
+            "nguonc": "dem-cua-ke-ngoc"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 29,
+          "title": "Secrets",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1616675"
+          },
+          "slugs": {
+            "kkphim": "secrets",
+            "vsmov": "bi-mat-2026"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 30,
+          "title": "HONEY TRAP",
+          "season": 1,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "tv",
+          "rank": 31,
+          "title": "Always on Call",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "338930"
+          },
+          "slugs": {
+            "kkphim": "tien-tuyen-phong-cap-cuu",
+            "vsmov": "tien-tuyen-phong-cap-cuu",
+            "nguonc": "tien-tuyen-phong-cap-cuu"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 32,
+          "title": "100 Days of Deception",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "293607"
+          },
+          "slugs": {
+            "kkphim": "100-ngay-lua-doi",
+            "vsmov": "100-ngay-lua-doi",
+            "nguonc": "100-ngay-lua-doi"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 33,
+          "title": "Never Surrender",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1616687"
+          },
+          "slugs": {
+            "kkphim": "khong-dau-hang-2026",
+            "vsmov": "khong-dau-hang-2026",
+            "nguonc": "khong-dau-hang-2026"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 34,
+          "title": "Vitoria",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1043808"
+          },
+          "slugs": {
+            "kkphim": "vitoria",
+            "vsmov": "vitoria",
+            "nguonc": "vitoria"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 35,
+          "title": "Hanuman Ansh",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "tv",
+          "rank": 36,
+          "title": "Stranded with my Mother-in-Law",
+          "season": 4,
+          "tmdb": {
+            "type": "tv",
+            "id": "224330"
+          },
+          "slugs": {
+            "kkphim": "mac-ket-voi-me-thong-gia-phan-4"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 37,
+          "title": "The Empress",
+          "season": 3,
+          "tmdb": {
+            "type": "tv",
+            "id": "131488"
+          },
+          "slugs": {
+            "kkphim": "hoang-hau-elisabeth-phan-3",
+            "vsmov": "hoang-hau-elisabeth-phan-3"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 38,
+          "title": "The Blue Road",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "300523"
+          },
+          "slugs": {
+            "vsmov": "con-duong-buon-dau",
+            "nguonc": "con-duong-buon-dau"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 39,
+          "title": "Alicia's Law",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "338562"
+          },
+          "slugs": {
+            "kkphim": "luat-cua-alicia",
+            "vsmov": "luat-cua-alicia",
+            "nguonc": "luat-cua-alicia"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 40,
+          "title": "Lupin",
+          "season": 4,
+          "tmdb": {
+            "type": "tv",
+            "id": "96677"
+          },
+          "slugs": {
+            "kkphim": "sieu-trom-lupin-phan-4",
+            "vsmov": "lupin-phan-4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "all-time",
+      "title": "Hay nhất mọi thời đại",
+      "shortTitle": "Mọi thời đại",
+      "description": "Lượt xem cao nhất trong 91 ngày đầu trên Netflix",
+      "badges": false,
+      "period": null,
+      "items": [
+        {
+          "category": "films",
+          "rank": 1,
+          "title": "KPop Demon Hunters",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "803796"
+          },
+          "slugs": {
+            "kkphim": "tho-san-quy-kpop",
+            "nguonc": "tho-san-quy-kpop"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 2,
+          "title": "Squid Game",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "93405"
+          },
+          "slugs": {
+            "vsmov": "tro-choi-con-muc-phan-1",
+            "nguonc": "tro-choi-con-muc-phan-1"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 3,
+          "title": "Wednesday",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "119051"
+          },
+          "slugs": {
+            "kkphim": "thu-tu-phan-1",
+            "vsmov": "thu-tu-kinh-hoang-phan-1",
+            "nguonc": "thu-tu-phan-1"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 4,
+          "title": "Red Notice",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "512195"
+          },
+          "slugs": {
+            "vsmov": "lenh-truy-na-do",
+            "nguonc": "lenh-truy-na-do"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 5,
+          "title": "Squid Game",
+          "season": 2,
+          "tmdb": {
+            "type": "tv",
+            "id": "93405"
+          },
+          "slugs": {
+            "kkphim": "tro-choi-con-muc-phan-2",
+            "vsmov": "tro-choi-con-muc-phan-2",
+            "nguonc": "tro-choi-con-muc-phan-2"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 6,
+          "title": "Carry-On",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1005331"
+          },
+          "slugs": {
+            "kkphim": "hanh-ly-xach-tay",
+            "vsmov": "hanh-ly-xach-tay",
+            "nguonc": "hanh-ly-xach-tay"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 7,
+          "title": "Don't Look Up",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "646380"
+          },
+          "slugs": {
+            "nguonc": "dung-nhin-len"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 8,
+          "title": "The Adam Project",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "696806"
+          },
+          "slugs": {
+            "vsmov": "du-an-adam",
+            "nguonc": "du-an-adam"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 9,
+          "title": "Bird Box",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "405774"
+          },
+          "slugs": {
+            "nguonc": "long-chim"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 10,
+          "title": "Back in Action",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "993710"
+          },
+          "slugs": {
+            "kkphim": "tinh-bao-tai-xuat",
+            "vsmov": "tinh-bao-tai-xuat",
+            "nguonc": "tinh-bao-tai-xuat"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 11,
+          "title": "Squid Game",
+          "season": 3,
+          "tmdb": {
+            "type": "tv",
+            "id": "93405"
+          },
+          "slugs": {
+            "kkphim": "tro-choi-con-muc-phan-3",
+            "vsmov": "tro-choi-con-muc-phan-3",
+            "nguonc": "tro-choi-con-muc-phan-3"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 12,
+          "title": "Swapped",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1007757"
+          },
+          "slugs": {
+            "kkphim": "cuoc-phieu-luu-bien-hoa",
+            "vsmov": "cuoc-phieu-luu-bien-hoa",
+            "nguonc": "cuoc-phieu-luu-bien-hoa"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 13,
+          "title": "Leave the World Behind",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "726209"
+          },
+          "slugs": {
+            "kkphim": "bo-the-gioi-lai-sau-lung",
+            "vsmov": "bo-the-gioi-lai-sau-lung",
+            "nguonc": "bo-the-gioi-lai-sau-lung"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 14,
+          "title": "Adolescence",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "249042"
+          },
+          "slugs": {
+            "kkphim": "bien-co-tuoi-thanh-nien",
+            "nguonc": "bien-co-tuoi-thanh-nien"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 15,
+          "title": "Stranger Things",
+          "season": 4,
+          "tmdb": {
+            "type": "tv",
+            "id": "66732"
+          },
+          "slugs": {
+            "kkphim": "cau-be-mat-tich-phan-4",
+            "vsmov": "cau-be-mat-tich-p4",
+            "nguonc": "cau-be-mat-tich-phan-4"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 16,
+          "title": "War Machine",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1265609"
+          },
+          "slugs": {
+            "kkphim": "co-may-chien-tranh-2026",
+            "vsmov": "co-may-chien-tranh",
+            "nguonc": "co-may-chien-tranh-2026"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 17,
+          "title": "Stranger Things",
+          "season": 5,
+          "tmdb": {
+            "type": "tv",
+            "id": "66732"
+          },
+          "slugs": {
+            "kkphim": "cau-be-mat-tich-phan-5",
+            "vsmov": "cau-be-mat-tich-p5",
+            "nguonc": "cau-be-mat-tich-phan-5"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 18,
+          "title": "I Will Find You",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "278178"
+          },
+          "slugs": {
+            "kkphim": "cha-se-tim-con",
+            "vsmov": "cha-se-tim-con",
+            "nguonc": "cha-se-tim-con"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 19,
+          "title": "Wednesday",
+          "season": 2,
+          "tmdb": {
+            "type": "tv",
+            "id": "119051"
+          },
+          "slugs": {
+            "kkphim": "thu-tu-phan-2",
+            "vsmov": "thu-tu-kinh-hoang-phan-2",
+            "nguonc": "thu-tu-phan-2"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 20,
+          "title": "DAHMER",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "tv",
+          "rank": 21,
+          "title": "Bridgerton",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "91239"
+          },
+          "slugs": {
+            "kkphim": "gia-toc-bridgerton-phan-1",
+            "vsmov": "bridgerton-phan-1",
+            "nguonc": "dong-toc-bridgerton-phan-1"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 22,
+          "title": "The Queen's Gambit",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "87739"
+          },
+          "slugs": {
+            "kkphim": "gambit-hau",
+            "nguonc": "gambit-hau"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 23,
+          "title": "Bridgerton",
+          "season": 3,
+          "tmdb": {
+            "type": "tv",
+            "id": "91239"
+          },
+          "slugs": {
+            "kkphim": "gia-toc-bridgerton-phan-3",
+            "vsmov": "bridgerton-phan-3",
+            "nguonc": "dong-toc-bridgerton-phan-3"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 24,
+          "title": "Money Heist",
+          "season": 4,
+          "tmdb": {
+            "type": "tv",
+            "id": "71446"
+          },
+          "slugs": {
+            "kkphim": "phi-vu-trieu-do-phan-4",
+            "vsmov": "phi-vu-trieu-do-phan-4"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 25,
+          "title": "Troll",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "736526"
+          },
+          "slugs": {
+            "kkphim": "troll-quy-nui-khong-lo",
+            "vsmov": "troll-quy-nui-khong-lo",
+            "nguonc": "troll-quy-nui-khong-lo"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 26,
+          "title": "Under Paris",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "tv",
+          "rank": 27,
+          "title": "Lupin",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "96677"
+          },
+          "slugs": {
+            "kkphim": "sieu-trom-lupin-phan-1",
+            "vsmov": "lupin-phan-1"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 28,
+          "title": "Money Heist",
+          "season": 5,
+          "tmdb": {
+            "type": "tv",
+            "id": "71446"
+          },
+          "slugs": {
+            "kkphim": "phi-vu-trieu-do-phan-5",
+            "vsmov": "phi-vu-trieu-do-phan-5"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 29,
+          "title": "Society of the Snow",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "films",
+          "rank": 30,
+          "title": "Exterritorial",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1233069"
+          },
+          "slugs": {
+            "kkphim": "ngoai-lanh-tho",
+            "vsmov": "ngoai-lanh-tho",
+            "nguonc": "ngoai-lanh-tho"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 31,
+          "title": "The Great Flood",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "982843"
+          },
+          "slugs": {
+            "kkphim": "dai-hong-thuy",
+            "vsmov": "dai-hong-thuy",
+            "nguonc": "dai-hong-thuy-2025"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 32,
+          "title": "Nowhere",
+          "season": null,
+          "tmdb": null,
+          "slugs": {
+            "kkphim": "nowhere"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 33,
+          "title": "The Platform",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "619264"
+          },
+          "slugs": {
+            "vsmov": "ho-sau-doi-khat",
+            "nguonc": "ho-sau-doi-khat"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 34,
+          "title": "Money Heist",
+          "season": 3,
+          "tmdb": {
+            "type": "tv",
+            "id": "71446"
+          },
+          "slugs": {
+            "kkphim": "phi-vu-trieu-do-phan-3",
+            "vsmov": "phi-vu-trieu-do-phan-3"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 35,
+          "title": "La Palma",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "242977"
+          },
+          "slugs": {
+            "kkphim": "la-palma",
+            "nguonc": "la-palma"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 36,
+          "title": "Lupin",
+          "season": 2,
+          "tmdb": {
+            "type": "tv",
+            "id": "96677"
+          },
+          "slugs": {
+            "kkphim": "sieu-trom-lupin-phan-2",
+            "vsmov": "lupin-phan-2"
+          }
+        },
+        {
+          "category": "tv",
+          "rank": 37,
+          "title": "Teach You a Lesson",
+          "season": 1,
+          "tmdb": {
+            "type": "tv",
+            "id": "276161"
+          },
+          "slugs": {
+            "kkphim": "bai-hoc-dang-doi",
+            "vsmov": "bai-hoc-dang-doi",
+            "nguonc": "bai-hoc-dang-doi"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 38,
+          "title": "Counterattack",
+          "season": null,
+          "tmdb": null,
+          "slugs": {}
+        },
+        {
+          "category": "films",
+          "rank": 39,
+          "title": "Ad Vitam",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1261501"
+          },
+          "slugs": {
+            "kkphim": "ad-vitam-tron-doi",
+            "vsmov": "ad-vitam-tron-doi",
+            "nguonc": "ad-vitam-tron-doi"
+          }
+        },
+        {
+          "category": "films",
+          "rank": 40,
+          "title": "Brick",
+          "season": null,
+          "tmdb": {
+            "type": "movie",
+            "id": "1425045"
+          },
+          "slugs": {
+            "kkphim": "buc-tuong-bi-an",
+            "vsmov": "buc-tuong-bi-an",
+            "nguonc": "buc-tuong-bi-an"
+          }
+        }
+      ]
+    }
   ]
 }

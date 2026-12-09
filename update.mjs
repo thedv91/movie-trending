@@ -1,11 +1,67 @@
-// Builds trending.json: Netflix's weekly Top 10 for one country, with each title resolved to
-// its slug on every catalogue the app reads. Run through ./update.sh, which also commits and pushes.
+// Builds trending.json: the Netflix charts listed in LISTS, with each title resolved to its slug
+// on every catalogue the app reads. Run through ./update.sh, which also commits and pushes.
 
 import { writeFile } from "node:fs/promises";
 
 const COUNTRY = "VN";
-const TOP10_TSV = "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv";
+const TOP10_DATA = "https://www.netflix.com/tudum/top10/data";
 const OUTPUT = new URL("./trending.json", import.meta.url);
+// Netflix publishes 10 titles in each of its 4 global categories, so 40 is the most a list
+// merged from them can hold.
+const MERGED_LIST_LENGTH = 40;
+
+/**
+ * The app draws one row per list, in this order, so adding, removing or reordering an entry
+ * here is all it takes to change the app's chart rows. `id` keys the app's caches and focus,
+ * so it must stay unique and stable. `shortTitle` names the list's tab on the Top screen.
+ * `badges` puts the list's ranks on movie cards and the detail page across the app.
+ */
+const LISTS = [
+  {
+    id: "vn-tv-weekly",
+    title: "Top 10 phim bộ tuần này",
+    shortTitle: "Phim bộ",
+    description: "Top 10 Netflix tại Việt Nam, cập nhật mỗi tuần",
+    badges: true,
+    chart: () => countryWeekly("tv"),
+  },
+  {
+    id: "vn-films-weekly",
+    title: "Top 10 phim lẻ tuần này",
+    shortTitle: "Phim lẻ",
+    description: "Top 10 Netflix tại Việt Nam, cập nhật mỗi tuần",
+    badges: true,
+    chart: () => countryWeekly("films"),
+  },
+  {
+    id: "global-weekly",
+    title: "Thịnh hành toàn cầu",
+    shortTitle: "Toàn cầu",
+    description: "Top 40 Netflix toàn cầu tuần này, phim bộ và phim lẻ",
+    badges: false,
+    chart: globalWeekly,
+  },
+  {
+    id: "all-time",
+    title: "Hay nhất mọi thời đại",
+    shortTitle: "Mọi thời đại",
+    description: "Lượt xem cao nhất trong 91 ngày đầu trên Netflix",
+    badges: false,
+    chart: mostPopular,
+  },
+];
+
+/**
+ * Release years for charted titles whose name also belongs to an older film or series on the
+ * catalogues, keyed by category and Netflix title. Netflix publishes no year, so without one the
+ * matcher takes the newest namesake that has a TMDB id: VSMov's 1997 "Nowhere" for Netflix's
+ * 2023 film, which KKPhim carries with no TMDB id. A year also lets a record without a TMDB id
+ * match on its name, season and year. Catalogues date a late-December release by either year,
+ * so a record one year off still matches.
+ */
+const RELEASE_YEARS = {
+  "films|Nowhere": 2023,
+};
 
 // Keys match the app's SourceId.id values.
 const SOURCES = {
@@ -53,11 +109,17 @@ function withoutSeason(name) {
   return name.replace(SEASON_IN_NAME, "").trim();
 }
 
-/** Netflix writes "Show: Season 3" or "Show: Limited Series"; a limited series is TMDB season 1. */
-function seasonOfNetflixTitle(seasonTitle) {
-  const match = /Season (\d+)/i.exec(seasonTitle);
+/**
+ * Netflix writes "Show: Season 3", "Show: Part 3" (Money Heist, Lupin), "Show 4" (Stranger
+ * Things) or "Show: Limited Series". Parts are numbered as TMDB seasons, and a limited series
+ * is TMDB season 1.
+ */
+function seasonOfNetflixTitle(seasonTitle, showTitle) {
+  const match = /(?:Season|Part) (\d+)/i.exec(seasonTitle);
   if (match) return Number(match[1]);
-  return /Limited Series/i.test(seasonTitle) ? 1 : null;
+  if (/Limited Series/i.test(seasonTitle)) return 1;
+  const numbered = seasonTitle.startsWith(showTitle) ? /^\s+(\d+)$/.exec(seasonTitle.slice(showTitle.length)) : null;
+  return numbered ? Number(numbered[1]) : null;
 }
 
 /** A source's season for a record: tmdb.season when filled, else a "(Season N)" suffix on its name. */
@@ -73,29 +135,71 @@ async function fetchText(url) {
   return response.text();
 }
 
-async function latestWeekRows() {
-  const lines = (await fetchText(TOP10_TSV)).trim().split("\n");
-  const header = lines[0].split("\t");
-  const column = (name) => header.indexOf(name);
-  const rows = lines
-    .slice(1)
-    .map((line) => line.split("\t"))
-    .filter((cells) => cells[column("country_iso2")] === COUNTRY);
+const tsvFiles = new Map();
+
+/** A Top 10 data file as one object per row, keyed by its header; each file is downloaded once. */
+function readTsv(name) {
+  if (!tsvFiles.has(name)) {
+    tsvFiles.set(name, fetchText(`${TOP10_DATA}/${name}`).then((text) => {
+      const [header, ...lines] = text.trim().split("\n").map((line) => line.split("\t"));
+      return lines.map((cells) => Object.fromEntries(header.map((column, index) => [column, cells[index]])));
+    }));
+  }
+  return tsvFiles.get(name);
+}
+
+/** The countries file says "TV" and "Films"; the global files say "TV (English)", "Films (Non-English)" and so on. */
+function categoryOf(row) {
+  return row.category.startsWith("TV") ? "tv" : "films";
+}
+
+function entryOf(row, rank) {
+  const category = categoryOf(row);
+  return {
+    category,
+    rank,
+    title: row.show_title,
+    season: category === "tv" ? seasonOfNetflixTitle(row.season_title, row.show_title) : null,
+  };
+}
+
+const latestWeek = (rows) => rows.map((row) => row.week).sort().at(-1);
+
+/**
+ * Netflix ranks each of its four global categories (films and series, English and not)
+ * separately. A list here holds both films and series, so the four are merged by views
+ * (hours viewed divided by runtime, which Netflix publishes to compare titles of any length)
+ * and ranked again, keeping the first MERGED_LIST_LENGTH.
+ */
+function topByViews(rows, viewsColumn) {
+  return [...rows]
+    .sort((a, b) => Number(b[viewsColumn]) - Number(a[viewsColumn]))
+    .slice(0, MERGED_LIST_LENGTH)
+    .map((row, index) => entryOf(row, index + 1));
+}
+
+/** One category of a country's latest weekly Top 10, in Netflix's order. */
+async function countryWeekly(category) {
+  const rows = (await readTsv("all-weeks-countries.tsv")).filter((row) => row.country_iso2 === COUNTRY);
   if (rows.length === 0) throw new Error(`No rows for country ${COUNTRY}`);
-  const week = rows.map((cells) => cells[column("week")]).sort().at(-1);
+  const week = latestWeek(rows);
   const entries = rows
-    .filter((cells) => cells[column("week")] === week)
-    .map((cells) => {
-      const isTv = cells[column("category")] === "TV";
-      return {
-        category: isTv ? "tv" : "films",
-        rank: Number(cells[column("weekly_rank")]),
-        title: cells[column("show_title")],
-        season: isTv ? seasonOfNetflixTitle(cells[column("season_title")]) : null,
-      };
-    })
-    .sort((a, b) => a.category.localeCompare(b.category) || a.rank - b.rank);
-  return { week, entries };
+    .filter((row) => row.week === week && categoryOf(row) === category)
+    .map((row) => entryOf(row, Number(row.weekly_rank)))
+    .sort((a, b) => a.rank - b.rank);
+  return { period: week, entries };
+}
+
+/** The latest week's most viewed titles worldwide, films and series together. */
+async function globalWeekly() {
+  const rows = await readTsv("all-weeks-global.tsv");
+  const week = latestWeek(rows);
+  return { period: week, entries: topByViews(rows.filter((row) => row.week === week), "weekly_views") };
+}
+
+/** Netflix's all-time most viewed titles over their first 91 days, films and series together. */
+async function mostPopular() {
+  return { period: null, entries: topByViews(await readTsv("most-popular.tsv"), "views_first_91_days") };
 }
 
 async function search(sourceId, keyword) {
@@ -121,19 +225,28 @@ async function search(sourceId, keyword) {
   }
 }
 
+function isNearYear(record, releaseYear) {
+  return Math.abs(record.year - releaseYear) <= 1;
+}
+
+function hasSameName(entry, record) {
+  return normalize(withoutSeason(record.originalName)) === normalize(entry.title);
+}
+
 function isSameTitle(entry, record) {
   const kind = entry.category === "tv" ? "tv" : "movie";
-  return record.tmdbId && record.tmdbType === kind && normalize(withoutSeason(record.originalName)) === normalize(entry.title);
+  return record.tmdbId && record.tmdbType === kind && hasSameName(entry, record);
 }
 
 /**
  * The TMDB id every source is matched on. Short titles collide ("Steps" names a 2026 film and a
  * 2021 one), and a weekly chart is led by recent releases, so the newest exact match wins.
  */
-function anchorTmdbId(entry, recordsBySource) {
+function anchorTmdbId(entry, recordsBySource, releaseYear) {
   const candidates = Object.values(recordsBySource)
     .flat()
     .filter((record) => isSameTitle(entry, record))
+    .filter((record) => releaseYear == null || isNearYear(record, releaseYear))
     .filter((record) => entry.season == null || [entry.season, null].includes(seasonOfRecord(record)));
   candidates.sort((a, b) => b.year - a.year);
   return candidates[0]?.tmdbId ?? null;
@@ -159,7 +272,8 @@ async function resolve(entry) {
   const sourceIds = Object.keys(SOURCES);
   const results = await Promise.all(sourceIds.map((id) => search(id, entry.title)));
   const recordsBySource = Object.fromEntries(sourceIds.map((id, index) => [id, results[index]]));
-  const tmdbId = anchorTmdbId(entry, recordsBySource);
+  const releaseYear = RELEASE_YEARS[`${entry.category}|${entry.title}`];
+  const tmdbId = anchorTmdbId(entry, recordsBySource, releaseYear);
   const slugs = {};
   let tmdbType = null;
   if (tmdbId) {
@@ -170,26 +284,61 @@ async function resolve(entry) {
         tmdbType = record.tmdbType;
       }
     }
+  } else if (releaseYear) {
+    for (const id of sourceIds) {
+      const record = recordsBySource[id].find(
+        (record) => hasSameName(entry, record) && isNearYear(record, releaseYear) && seasonOfRecord(record) === entry.season,
+      );
+      if (record) slugs[id] = record.slug;
+    }
   }
   return { ...entry, tmdb: tmdbId ? { type: tmdbType, id: tmdbId } : null, slugs };
 }
 
-const { week, entries } = await latestWeekRows();
-console.log(`Netflix Top 10, ${COUNTRY}, week of ${week}: ${entries.length} titles`);
-const items = [];
-for (const entry of entries) {
-  const item = await resolve(entry);
-  const found = Object.keys(item.slugs);
-  console.log(`  ${item.category} #${item.rank} ${item.title}${item.season ? ` S${item.season}` : ""}: ${found.length ? found.join(", ") : "not found"}`);
-  items.push(item);
-  await sleep(PAUSE_BETWEEN_TITLES_MS);
+const resolved = new Map();
+
+/** Resolves each title once, however many lists chart it, so the catalogues see one round of searches per title. */
+async function resolveOnce(entry) {
+  const key = `${entry.category}|${entry.title}|${entry.season}`;
+  if (!resolved.has(key)) {
+    const item = await resolve(entry);
+    const found = Object.keys(item.slugs);
+    console.log(`  ${item.category} ${item.title}${item.season ? ` S${item.season}` : ""}: ${found.length ? `${found.join(", ")} (tmdb ${item.tmdb?.id ?? "none, matched by year"})` : "not found"}`);
+    resolved.set(key, { tmdb: item.tmdb, slugs: item.slugs });
+    await sleep(PAUSE_BETWEEN_TITLES_MS);
+  }
+  return { ...entry, ...resolved.get(key) };
 }
+
+async function resolveAll(entries) {
+  const items = [];
+  for (const entry of entries) items.push(await resolveOnce(entry));
+  return items;
+}
+
+// Every data file downloads up front, so none waits behind the throttled catalogue searches.
+const charts = await Promise.all(LISTS.map(({ chart }) => chart()));
+const lists = [];
+for (const [index, { chart, ...list }] of LISTS.entries()) {
+  const { period, entries } = charts[index];
+  console.log(`${list.id}${period ? `, ${period}` : ""}: ${entries.length} titles`);
+  const items = await resolveAll(entries);
+  console.log(`  ${items.filter((item) => Object.keys(item.slugs).length).length}/${items.length} found on at least one source`);
+  lists.push({ ...list, period, items });
+}
+
+// `country`, `week` and `items` keep the Vietnam weekly chart in the shape app builds without
+// `lists` require, so a push never breaks an install that has not updated; update.sh reads `week`.
+const vnTv = await countryWeekly("tv");
+const vnFilms = await countryWeekly("films");
+const legacyItems = await resolveAll([...vnFilms.entries, ...vnTv.entries]);
 
 const feed = {
   country: COUNTRY,
-  week,
+  week: vnTv.period,
   source: "https://www.netflix.com/tudum/top10",
-  items,
+  items: legacyItems,
+  lists,
 };
 await writeFile(OUTPUT, JSON.stringify(feed, null, 2) + "\n");
-console.log(`Wrote trending.json: ${items.filter((item) => Object.keys(item.slugs).length).length}/${items.length} titles found on at least one source`);
+console.log(`Wrote trending.json: ${lists.length} lists, ${resolved.size} distinct titles`);
